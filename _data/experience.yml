@@ -1,6 +1,22 @@
+- company: HubSpot, Inc.
+  url: https://www.hubspot.com/
+  time: Jan 2024 - April 2024
+  position: Software Engineer Intern
+  description: I worked in the Communications Live Chat Frontend team. This team is responsible for the live chat widget and Chatflows-ui (a tool used for configuring the live chat).
+  work:
+    - thing: Developed a Quick Reply feature to enable the users to respond without opening the chat widget using React, Styled Components, TypeScript, and Redux, achieving a 20% increase in user response rates.
+    - thing: Utilized Redux Toolkit for efficient state management, reducing server requests by 25% and contributing to a more scalable code.
+    - thing: Implemented comprehensive unit tests using React Testing Library increasing the code coverage by 30%.
+  tech:
+    - used: React
+    - used: Typescript
+    - used: Redux Toolkit
+    - used: React Testing Library
+    - used: Styled Components
+
 - company: ClearBlade, Inc.
   url: https://www.clearblade.com/
-  time: May 2023 - Present
+  time: May 2023 - December 2023
   position: Software Engineer Intern
   description: I worked in the Intelligent Assets team. This product is the UI from which the users can monitor their assets and perform operations on them in real time.
   work:
