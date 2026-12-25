@@ -1,15 +1,122 @@
----
-layout: default
----
-
-<div id="site">
-  {% include switch.html %}
-  {% include intro.html %}
-  {% include background.html %}
-  {% include skills.html %}
-  {% include experience.html %}
-  <!-- {% include featured-projects.html %} -->
-  {% include other-projects.html %}
-  {% include footer.html %}
-  {% include top-button.html %}
-</div>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rhythm Patel, software engineer</title>
+<meta name="description" content="Software engineer at Meta working on ads infrastructure.">
+<meta property="og:title" content="Rhythm Patel, software engineer">
+<meta property="og:description" content="Software engineer at Meta working on ads infrastructure.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://rhythm-3099.github.io/">
+<meta name="google-site-verification" content="DCl7VAf9tcz6eD9gb67NfkNnJ1PKRNcg8qQiwpbx9Lk">
+<link rel="icon" href="img/emojis/technologist.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f7fb;--ink:#14213d;--soft:#505b76;--line:#d8dce8;--accent:#2a46d1;--on:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#131a2c;--ink:#e8ebf5;--soft:#a7b0c8;--line:#2d3752;--accent:#93a6ff;--on:#131a2c}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "Instrument Sans",system-ui,sans-serif}
+.wrap{max-width:860px;margin:auto;padding:0 24px}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1;margin:0}
+header.wrap{padding-block:96px 56px}
+h1{font-size:clamp(3.2rem,12vw,6.5rem);font-weight:800;letter-spacing:-.035em}
+.intro{font-size:clamp(1.15rem,3vw,1.4rem);max-width:34ch;margin:24px 0}
+nav{display:flex;flex-wrap:wrap;gap:8px 24px;font-weight:600}
+.filter{position:sticky;top:0;background:var(--bg);border-block:1px solid var(--line);padding:12px 0;z-index:1}
+.filter .wrap{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.filter span{margin-right:8px;font-weight:600}
+button{font:inherit;font-size:.92rem;padding:4px 14px;border:1px solid var(--line);border-radius:99px;background:none;color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--on)}
+h2{font-size:2rem;margin:72px 0 8px}
+.row{display:grid;grid-template-columns:180px 1fr;gap:24px;padding:28px 0;border-bottom:1px solid var(--line)}
+.row[hidden]{display:none}
+.row p{margin:6px 0;max-width:66ch}
+.when,.role{color:var(--soft)}
+.row h3{font-size:1.45rem}
+h3 a{color:inherit}
+.points{padding-left:18px;margin:10px 0;max-width:66ch}
+.tags{display:flex;flex-wrap:wrap;gap:0 16px;list-style:none;padding:0;margin:10px 0 0;color:var(--soft);font-size:.92rem}
+.links{display:flex;gap:18px;font-weight:600}
+footer.wrap{padding-block:0 72px}
+@media (max-width:620px){header.wrap{padding-top:56px}.row{grid-template-columns:1fr;gap:4px}.when:empty{display:none}.filter{position:static}}
+@media print{.filter,nav{display:none}}
+</style>
+</head>
+<body>
+<header class="wrap">
+<h1>Rhythm Patel</h1>
+<p class="intro">I'm a software engineer at Meta, working on ads infrastructure. Before that I built chat features at HubSpot and a design system at Toddle.</p>
+<nav aria-label="Contact">
+<a href="mailto:prhythm3099@gmail.com">prhythm3099@gmail.com</a>
+<a href="https://github.com/rhythm-3099">GitHub</a>
+<a href="https://www.linkedin.com/in/rhythm-3099/">LinkedIn</a>
+<a href="https://drive.google.com/drive/folders/1iZuNRwolzOF2uAvfskm6W2_tfheJSAaw">Resume</a>
+</nav>
+</header>
+<div class="filter" hidden><div class="wrap" role="group" aria-label="Filter experience and projects by technology"><span>Show work using</span><button type="button" aria-pressed="false">Python</button><button type="button" aria-pressed="false">React</button><button type="button" aria-pressed="false">TypeScript</button><button type="button" aria-pressed="false">SQL</button><button type="button" aria-pressed="false">Spark</button><button type="button" aria-pressed="false">AWS</button><button type="button" aria-pressed="false">Node</button><p id="count" role="status" style="margin:0;color:var(--soft)"></p></div></div>
+<main class="wrap">
+<section><h2>Experience</h2><article class="row" data-tags="Python|PHP|C++|SQL|Spark">
+<p class="when">Feb 2025 to now</p>
+<div><h3><a href="https://www.meta.com/">Meta</a></h3><p class="role">Software engineer</p><p>Infrastructure and product engineer for regulated and youth ads</p><ul class="points"><li>Designed a multi-stage distributed delivery pipeline that expands targeting for regulated ads, and took it from alpha to launch.</li><li>Re-architected a high-volume Spark batch pipeline, cutting compute cost by 95% and end-to-end latency by 90%.</li><li>Built a production ETL platform for ads experimentation.</li><li>Built an AI-assisted analysis tool with Claude Code that saves 60 to 75 minutes per data investigation.</li></ul><ul class="tags"><li>Python</li><li>PHP</li><li>C++</li><li>SQL</li><li>Spark</li></ul></div>
+</article><article class="row" data-tags="React|Redux|TypeScript|React Testing Library|Styled Components">
+<p class="when">Jan 2024 to Feb 2025</p>
+<div><h3><a href="https://www.hubspot.com/">HubSpot</a></h3><p class="role">Software engineer</p><p>Built messaging features for the live chat platform.</p><ul class="points"><li>Led a messaging automation feature that raised user engagement by 25% and cut average response time by 15%.</li><li>Covered critical messaging components with unit and integration tests (95%+ coverage).</li><li>Built reusable UI components that improved user satisfaction scores by 20%.</li></ul><ul class="tags"><li>React</li><li>Redux</li><li>TypeScript</li><li>React Testing Library</li><li>Styled Components</li></ul></div>
+</article><article class="row" data-tags="React|Node|Go|PostgreSQL|SQL">
+<p class="when">May to Dec 2023</p>
+<div><h3><a href="https://www.clearblade.com/">ClearBlade</a></h3><p class="role">Software engineer intern</p><p>Built data exploration and IoT simulation tools.</p><ul class="points"><li>Cut data retrieval time by 40% with a paginated, multi-column table and query optimization.</li><li>Built a real-time dashboard simulating thousands of IoT assets, with device messaging under 300 ms on average.</li></ul><ul class="tags"><li>React</li><li>Node</li><li>Go</li><li>PostgreSQL</li><li>SQL</li></ul></div>
+</article><article class="row" data-tags="React|TypeScript|Tailwind CSS|GitLab CI/CD">
+<p class="when">Jul 2021 to May 2022</p>
+<div><h3><a href="https://www.toddleapp.com/">Toddle</a></h3><p class="role">Software engineer</p><p>Built the design system and tools other frontend teams used.</p><ul class="points"><li>Designed a component library that raised frontend developer productivity by about 20%.</li><li>Co-led a math equation editor that converts LaTeX to images and back in about 3 seconds.</li><li>Cut cross-project dependency update time by 30% with GitLab multi-project pipelines.</li></ul><ul class="tags"><li>React</li><li>TypeScript</li><li>Tailwind CSS</li><li>GitLab CI/CD</li></ul></div>
+</article><article class="row" data-tags="React|TypeScript|AWS">
+<p class="when">Jan to Jun 2021</p>
+<div><h3><a href="https://www.toddleapp.com/">Toddle</a></h3><p class="role">Software engineer intern</p><ul class="points"><li>Integrated a third-party image annotation tool, cutting image editing workflow time by 50%.</li></ul><ul class="tags"><li>React</li><li>TypeScript</li><li>AWS</li></ul></div>
+</article><article class="row" data-tags="Python|AWS">
+<p class="when">May to Jun 2020</p>
+<div><h3><a href="https://www.amazon.com/">Amazon</a></h3><p class="role">Software engineer intern</p><ul class="points"><li>Built a Pandas tool that validates datasets, cutting processing time for 1 GB files by 25%.</li><li>Launched automated data quality alerts through SES, reducing inconsistency issues by 50%.</li></ul><ul class="tags"><li>Python</li><li>AWS</li></ul></div>
+</article></section>
+<section><h2>Projects</h2><article class="row" data-tags="AWS">
+<p class="when"></p>
+<div><h3>Image recognition as a service</h3><p>An auto-scaling cloud service for deep learning inference that handles 100 concurrent requests within 5 minutes.</p><ul class="tags"><li>AWS</li><li>EC2</li><li>SQS</li></ul><p class="links"></p></div>
+</article><article class="row" data-tags="Python|SQL|AWS|Spark">
+<p class="when"></p>
+<div><h3>Change data capture</h3><p>Replicates changes from a MySQL database into S3 as they happen.</p><ul class="tags"><li>Python</li><li>SQL</li><li>AWS</li><li>Spark</li><li>Glue</li><li>Lambda</li></ul><p class="links"><a href="https://github.com/rhythm-3099/Change-Data-Capture" aria-label="Change data capture source code">Code</a></p></div>
+</article><article class="row" data-tags="Next.js">
+<p class="when"></p>
+<div><h3>Find My Events</h3><p>Post events and browse other people&#x27;s.</p><ul class="tags"><li>Next.js</li><li>Strapi</li><li>Cloudinary</li></ul><p class="links"><a href="https://github.com/rhythm-3099/find-my-events-frontend" aria-label="Find My Events source code">Code</a> <a href="https://findmyevents.vercel.app/" aria-label="Find My Events live demo">Live demo</a></p></div>
+</article><article class="row" data-tags="Node">
+<p class="when"></p>
+<div><h3>RentCents</h3><p>A marketplace for renting things from other people.</p><ul class="tags"><li>Node</li><li>Express</li><li>MongoDB</li><li>Angular</li></ul><p class="links"><a href="https://github.com/rhythm-3099/rentcents" aria-label="RentCents source code">Code</a></p></div>
+</article><article class="row" data-tags="React">
+<p class="when"></p>
+<div><h3>GitHub Eagle Eye</h3><p>Visualizes a GitHub user&#x27;s profile.</p><ul class="tags"><li>React</li><li>React Router</li><li>GitHub API</li></ul><p class="links"><a href="https://github.com/rhythm-3099/github-eagle-eye" aria-label="GitHub Eagle Eye source code">Code</a> <a href="https://github-eagle-eye.netlify.app/" aria-label="GitHub Eagle Eye live demo">Live demo</a></p></div>
+</article>
+<p><a href="https://github.com/rhythm-3099?tab=repositories">All repositories on GitHub</a></p></section>
+<section><h2>Education</h2>
+<article class="row"><p class="when">2024</p><div><h3>Arizona State University</h3><p>M.S. in Computer Science, GPA 4.00/4.00</p></div></article>
+<article class="row"><p class="when">2021</p><div><h3>DA-IICT, Gandhinagar</h3><p>B.Tech in Information and Communication Technology, GPA 3.87/4.00</p></div></article>
+</section>
+</main>
+<footer class="wrap">
+<h2>Say hello</h2>
+<p>Outside work I play tennis, read, and learn about personal finance. Email me at <a href="mailto:prhythm3099@gmail.com">prhythm3099@gmail.com</a>.</p>
+</footer>
+<script>
+const bar=document.querySelector('.filter'),btns=[...bar.querySelectorAll('button')],rows=[...document.querySelectorAll('.row[data-tags]')],count=document.getElementById('count');
+bar.hidden=false;
+btns.forEach(b=>b.addEventListener('click',()=>{
+  const on=b.getAttribute('aria-pressed')!=='true';
+  btns.forEach(x=>x.setAttribute('aria-pressed',String(on&&x===b)));
+  let n=0;
+  rows.forEach(r=>{r.hidden=on&&!r.dataset.tags.split('|').includes(b.textContent);if(!r.hidden)n++;});
+  count.textContent=on?n+(n===1?' match':' matches'):'';
+  document.querySelectorAll('main section').forEach(s=>{const l=s.querySelectorAll('.row[data-tags]');s.hidden=on&&![...l].some(r=>!r.hidden);});
+}));
+</script>
+</body>
+</html>
