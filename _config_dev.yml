@@ -24,9 +24,6 @@ exclude:
   - '*.gemspec'
   - 'README.md'
   - 'node_modules'
-  - 'build'
-  - 'gulpfile.js'
-  - 'package.json'
 
 keep_files:
   - 'CNAME'
